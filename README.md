@@ -21,11 +21,13 @@ Sl. No. Apparatus Specification Quantity
 4. Verify the theoretical and practical values.
 
 ## Formula Used: 
+<img width="154" height="83" alt="image" src="https://github.com/user-attachments/assets/57371123-b682-4635-8e7b-d595d248a4ba" />
 
 ## Circuit Diagram :
-
-## Output Calculation:
+<img width="545" height="356" alt="image" src="https://github.com/user-attachments/assets/604f0408-a15f-4295-bb98-3829a44cabe5" />
 
 ## Output Tabulation:
+<img width="691" height="191" alt="image" src="https://github.com/user-attachments/assets/7bd0d2b7-8121-40df-9bba-d069e2619b95" />
 
 ## Result:  
+**The voltage results convincingly seem to be in good agreement. The tables clearly indicate that the calculated and simulated results were found to be the same. Slight deviations in the experimental results might have been caused by fluctuating values in the ammeter making it hard to read precise values. In addition, setting the voltmeter to exactly 10V on the Digital Lab also proved to be a difficult task because the knob was too sensitive. If this experiment is to be redone, improvements can be made by taking enough time to set the source voltage on the Digital Lab to the correct value.**
